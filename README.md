@@ -1,6 +1,10 @@
-# noqeri-test
+# Assert ()
 
-Part of the Noqeri project ecosystem.
+**Testing.**
+
+## Overview
+
+Assert provides testing helpers, assertions, fixtures, and utilities for Noqeri projects.
 
 ## License
 
